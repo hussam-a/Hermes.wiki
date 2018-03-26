@@ -1,1 +1,1 @@
-Welcome to the EmbeddedMiniProject wiki!
+Welcome to the MessageDeliveryROS wiki!
