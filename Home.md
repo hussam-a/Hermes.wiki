@@ -1,1 +1,1 @@
-Welcome to the MessageDeliveryROS wiki!
+Welcome to the Hermes wiki!
